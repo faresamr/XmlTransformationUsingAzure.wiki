@@ -19,3 +19,4 @@ The core for all this to work simply resides in the Azure function I created, re
 
 ![](https://github.com/faresamr/XmlTransformationUsingAzure/blob/master/Images/Transformation%202.png)
 
+Important note: all files required using this approach are needed to be in 64bit encoding.
