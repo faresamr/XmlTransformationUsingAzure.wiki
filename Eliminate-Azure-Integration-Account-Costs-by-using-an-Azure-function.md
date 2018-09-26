@@ -75,3 +75,6 @@ The request body should be a JSON with following format
      }
 
 Important note: all files required using this approach are needed to be in 64bit encoding.
+
+
+To deploy the sample click [here](https://github.com/faresamr/XmlTransformationUsingAzure).
